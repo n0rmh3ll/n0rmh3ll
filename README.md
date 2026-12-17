@@ -80,7 +80,7 @@ I make code and break code: building offensive security tooling, poking at Activ
 ## `$ ./stats.sh`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=n0rmh3ll&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="n0rmh3ll's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=n0rmh3ll&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&v=2" height="165" alt="n0rmh3ll's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=n0rmh3ll&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css" height="165" alt="Most used languages" />
 </div>
 
